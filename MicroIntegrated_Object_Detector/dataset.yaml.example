@@ -1,0 +1,12 @@
+# Copy this file to dataset.yaml and replace the placeholder class names/paths.
+# Dataset must follow the Ultralytics YOLO detection format:
+# images/train, images/val, and corresponding labels/train, labels/val.
+path: C:/datasets/company_objects
+train: images/train
+val: images/val
+
+# Replace these placeholders with the exact class names and order used by labels.
+names:
+  0: component_a
+  1: component_b
+  2: component_c

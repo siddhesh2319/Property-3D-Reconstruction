@@ -1,0 +1,8 @@
+{
+  "model_path": "yolov8n.pt",
+  "confidence": 0.25,
+  "image_size": 640,
+  "known_classes": [],
+  "output_directory": "outputs",
+  "video_preview_interval": 12
+}
